@@ -1,0 +1,126 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  body {
+    background: #ffffff;
+    color: #333;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #004aad;
+    color: #fff;
+  }
+  
+  .navbar .brand {
+    font-size: 22px;
+    font-weight: bold;
+  }
+  
+  .nav-links a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  
+  .nav-links a:hover,
+  .nav-links .active {
+    color: #ffd700;
+  }
+  
+  /* Hero Section */
+  .hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+    background: #f9f9f9;
+  }
+  
+  .hero-text {
+    flex: 1;
+    max-width: 50%;
+  }
+  
+  .hero-text h1 {
+    font-size: 40px;
+    color: #004aad;
+  }
+  
+  .hero-text p {
+    margin: 20px 0;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  
+  .btn {
+    padding: 12px 25px;
+    background: #004aad;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #003380;
+  }
+  
+  .hero-img img {
+    width: 450px;
+    border-radius: 10px;
+  }
+  
+  /* Categories */
+  .categories {
+    padding: 60px 50px;
+    text-align: center;
+  }
+  
+  .categories h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #004aad;
+  }
+  
+  .category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  
+  .category-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #004aad;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+  }
+  
+  .category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+  }
+   
+  footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
